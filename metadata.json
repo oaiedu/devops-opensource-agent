@@ -1,0 +1,5 @@
+{
+  "name": "DevOps Pipeline Tutor",
+  "description": "An interactive chatbot agent that helps university students understand the different stages of a DevOps pipeline by simulating a real-world problem-solving scenario.",
+  "requestFramePermissions": []
+}
